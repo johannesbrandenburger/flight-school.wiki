@@ -1,3 +1,3 @@
 * [Home](Home)
-* [Blender Models](Blender Models)
+* [Blender Models](Blender%20Models)
   * [Chair](Chair)
