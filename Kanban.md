@@ -15,3 +15,4 @@
 
 # Definition of Done
 - Das Item ist vollständig konzipiert, umgesetzt, verifiziert und dokumentiert.
+- Der zugehörige Pull-Request in den "master" Branch ist abgeschlossen.
