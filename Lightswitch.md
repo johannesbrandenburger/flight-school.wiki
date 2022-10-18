@@ -1,0 +1,1 @@
+![lightswitch.png missing](https://github.com/johannesbrandenburger/cg-hs-lb-jb/tree/main/docs/GithubWiki/lightswitch.png)
