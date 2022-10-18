@@ -1,3 +1,6 @@
 * [Home](Home)
+* [Kanban](Kanban)
 * [Blender Models](Blender%20Models)
   * [Chair](Chair)
+  * [Table](Table)
+  * [Lightswitch](Lightswitch)
