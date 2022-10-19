@@ -4,4 +4,6 @@ Since these meshes were created to replace meshes in an existing model, the leng
 
 The seat pipe cover equals the basic seat pipe element, scaled with the factor 0.02.
 
+GLB export -> scale 0.25
+
 ![docs/GithubWiki/chair.jpg missing](https://github.com/johannesbrandenburger/cg-hs-lb-jb/blob/main/docs/GithubWiki/chair.jpeg)
