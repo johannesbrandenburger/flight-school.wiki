@@ -16,3 +16,4 @@
 # Definition of Done
 - Für alle Funktionen existiert ein DocString, bzw. wurde der DocString entsprechend den Änderungen angepasst.
 - Der zugehörige Pull-Request in den "master" Branch ist abgeschlossen.
+- Erstellte Dateien sind auf dem Repository, bzw. OneDrive abgelegt.
