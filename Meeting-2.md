@@ -12,6 +12,7 @@
 - Neues Board um aufkommende Fragen abzuarbeiten
 
 ## Neue Backlog-Items
+### Board 1
 - Flight Simulator: Start from Main Scene
 - Flight Simulator: Game Over Screen
 - Flight Simulator: Random Torus Objects
@@ -21,8 +22,18 @@
 - Flight Simulator: Score and Timer
 - Blender Glass not working in Three.js
 - 3rd-Party Models for Decoration
+- Monitor Model
+- Keyboard Model
+
+### Board 2
+- Control Panel
+- Vorgehen beim Entwurf und Umsetzung
+- Beschreibung des Programmdesigns
+- Installationsanleitung
+- Abgrenzung der verwendeten Models
 
 ## Neue Ready-Items
+### Board 1
 - Flight Simulator: Start from Main Scene
 - Flight Simulator: Game Over Screen
 - Flight Simulator: Random Torus Objects
@@ -31,6 +42,11 @@
 - Flight Simulator: Search Model for Plane
 - Flight Simulator: Score and Timer
 - Blender Glass not working in Three.js
+- Monitor Model
+- Keyboard Model
+
+### Board 2
+- Control Panel
 
 ## Release
 - Erster release abgearbeitet, Collision Detection, Walking Controls und erste Blender-Models erstellt/entwickelt.
