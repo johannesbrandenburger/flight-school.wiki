@@ -7,9 +7,30 @@
       Es gibt hier somit eine Abhängigkeit.
     - > Info: Durch die parallele Abarbeitung der Tasks in einem "normalen" Arbeitsumfeld würden diese Staus nicht entstehen, da während z.B. ein Elment in "develop" bearbeitet wird bereits ein abgeschlossenes Element aus "develop" in "verify" gepullt wird.
     - > Fazit: Kanban ist für dies Gruppenkonstelation mit den Spezialisierungen der einzelnen Teammitglieder und den individuellen Arbeitszeiten eher eher ungeeignet.
+- Swim-Lanes "Issues" bis jetzt noch nie verwendet
+  - > Grund: Bis jetzt noch nichts deployed. Somit kann es keine Issues geben.
+- Neues Board um aufkommende Fragen abzuarbeiten
 
 ## Neue Backlog-Items
+- Flight Simulator: Start from Main Scene
+- Flight Simulator: Game Over Screen
+- Flight Simulator: Random Torus Objects
+- Flight Simulator: Random 5x Torus Objects
+- Flight Simulator: Environment (Sky, Sun, Ocean)
+- Flight Simulator: Search Model for Plane
+- Flight Simulator: Score and Timer
+- Blender Glass not working in Three.js
+- 3rd-Party Models for Decoration
 
 ## Neue Ready-Items
+- Flight Simulator: Start from Main Scene
+- Flight Simulator: Game Over Screen
+- Flight Simulator: Random Torus Objects
+- Flight Simulator: Random 5x Torus Objects
+- Flight Simulator: Environment (Sky, Sun, Ocean)
+- Flight Simulator: Search Model for Plane
+- Flight Simulator: Score and Timer
+- Blender Glass not working in Three.js
 
 ## Release
+- Erster release abgearbeitet, Collision Detection, Walking Controls und erste Blender-Models erstellt/entwickelt.
