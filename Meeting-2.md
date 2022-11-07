@@ -31,6 +31,7 @@
 - Beschreibung des Programmdesigns
 - Installationsanleitung
 - Abgrenzung der verwendeten Models
+- Kapitel Tooling
 
 ## Neue Ready-Items
 ### Board 1
@@ -47,6 +48,7 @@
 
 ### Board 2
 - Control Panel
+- Kapitel Tooling
 
 ## Release
 - Erster release abgearbeitet, Collision Detection, Walking Controls und erste Blender-Models erstellt/entwickelt.
