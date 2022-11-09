@@ -10,6 +10,8 @@
 - Swim-Lanes "Issues" bis jetzt noch nie verwendet
   - > Grund: Bis jetzt noch nichts deployed. Somit kann es keine Issues geben.
 - Neues Board um aufkommende Fragen abzuarbeiten
+- Da die zu entwickelnde Web-Applikation Teil einer Prüfungsleistung ist und bei anderen Gruppen ein größerer Funktionsumfang beobachtet wurde, wird der Anspruch an die Prüfungsleistung erweitert.
+  - Der entwickelte Raum wird deshalb um einen Flight Simulator erweiterter. Dabei handelt es sich um eine Flugzeugsteuerung (ähnlich Google Earth). Mit dem Flugzeug können Punkte gesammelt werden, indem das Flugzeug durch Objekte gesteuert wird (Torus).
 
 ## Neue Backlog-Items
 ### Board 1
