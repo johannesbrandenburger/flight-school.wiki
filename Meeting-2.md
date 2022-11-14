@@ -1,4 +1,4 @@
-# Meeting 2
+# Meeting 2 03.11.
 - Die im letzten Meeting besprochene Auffälligkeit von einem zu geringen WIP-Limit für die "develop" Spalte ist wieder aufgetreten.
   Aus diesem Grund wird das WIP Limit für die "develop" Spalte von 5 auf 7 erhöht.
   - Grund für dieses Auftreten hängt mit der Arbeitsweise des Teams zusammen.
