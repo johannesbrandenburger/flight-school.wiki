@@ -20,3 +20,5 @@
 - Beschreibung Flugsimulator
 - Darstellung des Finalprodukts
 ## Release
+Die finalen Funktionen wurden Implementiert und zu einem Release zusammengefasst.
+Vereinzelt kleinere Tasks sind noch in Bearbeitung und werden im Verlauf der Woche fertiggestellt, sodass diese Teil der Abgabe am 21.11. sind.
